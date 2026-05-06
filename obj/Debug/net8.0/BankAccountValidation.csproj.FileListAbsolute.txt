@@ -1,0 +1,14 @@
+C:\Programming\BankAccountValidation\bin\Debug\net8.0\BankAccountValidation.exe
+C:\Programming\BankAccountValidation\bin\Debug\net8.0\BankAccountValidation.deps.json
+C:\Programming\BankAccountValidation\bin\Debug\net8.0\BankAccountValidation.runtimeconfig.json
+C:\Programming\BankAccountValidation\bin\Debug\net8.0\BankAccountValidation.dll
+C:\Programming\BankAccountValidation\bin\Debug\net8.0\BankAccountValidation.pdb
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\BankAccountValidation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\BankAccountValidation.AssemblyInfoInputs.cache
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\BankAccountValidation.AssemblyInfo.cs
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\BankAccountValidation.csproj.CoreCompileInputs.cache
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\BankAccountValidation.dll
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\refint\BankAccountValidation.dll
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\BankAccountValidation.pdb
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\BankAccountValidation.genruntimeconfig.cache
+C:\Programming\BankAccountValidation\obj\Debug\net8.0\ref\BankAccountValidation.dll
